@@ -1,0 +1,3 @@
+/Users/anvaybhandary/cpp/build/CMakeFiles/password_manager.dir
+/Users/anvaybhandary/cpp/build/CMakeFiles/edit_cache.dir
+/Users/anvaybhandary/cpp/build/CMakeFiles/rebuild_cache.dir
